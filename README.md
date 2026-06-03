@@ -45,10 +45,11 @@ While `dev` is running, editing any file under `payload/` triggers a hot reload.
 
 ## Current plugins
 
-<details>
-<summary>Syntax Highlighting</summary>
+### Syntax Highlighting
 
-Type <code>```</code> in Slack, then once Slack renders the code block, put the language extension on the first line and your code below it.
+Adds Shiki-powered highlighting to Slack code blocks.
+
+To use it, type <code>```</code> in Slack, then once Slack renders the code block, put the language extension on the first line and your code below it.
 
 Example:
 
@@ -62,8 +63,6 @@ const hello: string = "world";
 Supported languages: JavaScript, TypeScript, JSON, Python, Bash, HTML/XML, CSS, SQL, Go, and Rust.
 
 Supported aliases: `js`, `jsx`, `mjs`, `cjs`, `ts`, `tsx`, `json5`, `py`, `sh`, `shell`, `zsh`, `htm`, `xml`, `golang`, `rs`.
-
-</details>
 
 ## Project structure
 
