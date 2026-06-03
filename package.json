@@ -1,6 +1,6 @@
 {
 	"name": "@sirtenzin/remiss",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "A Slack desktop client mod for macOS — inject renderer plugins via Chrome DevTools Protocol",
 	"author": "sirtenzin",
 	"license": "MIT",
