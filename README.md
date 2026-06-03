@@ -10,7 +10,7 @@
 ## Installation
 
 ```bash
-bun install -g remiss
+bun i -g @sirtenzin/remiss
 ```
 
 Then install the resident Remiss agent:
