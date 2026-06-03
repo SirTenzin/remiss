@@ -1,0 +1,48 @@
+{
+	"name": "@sirtenzin/remiss",
+	"version": "0.1.0",
+	"description": "A Slack desktop client mod for macOS — inject renderer plugins via Chrome DevTools Protocol",
+	"author": "sirtenzin",
+	"license": "MIT",
+	"keywords": [
+		"slack",
+		"mod",
+		"cdp",
+		"devtools",
+		"macos",
+		"bun"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/sirtenzin/remiss.git"
+	},
+	"module": "index.ts",
+	"type": "module",
+	"bin": {
+		"remiss": "index.ts"
+	},
+	"files": [
+		"index.ts",
+		"src",
+		"payload",
+		"tsconfig.json",
+		"README.md",
+		"LICENSE"
+	],
+	"engines": {
+		"bun": ">=1.0.0"
+	},
+	"scripts": {
+		"dev": "bun --watch index.ts dev",
+		"prepublishOnly": "bun run index.ts build-payload"
+	},
+	"devDependencies": {
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	},
+	"dependencies": {
+		"shiki": "^4.1.0"
+	}
+}
